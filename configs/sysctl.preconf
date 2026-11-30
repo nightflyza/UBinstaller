@@ -5,6 +5,7 @@ net.inet.ip.portrange.randomized=0
 net.inet.ip.dummynet.io_fast=1
 net.inet.ip.forwarding=1
 net.inet.ip.connect_inaddr_wild=1
+net.link.bridge.log_mac_flap=0
 
 #hardcore 
 #net.inet.tcp.blackhole=2
