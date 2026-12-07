@@ -68,7 +68,7 @@ pkg install -y php85-pecl-memcached
 pkg install -y php85-pecl-redis
 
 
-pkg install -y graphviz
+#pkg install -y graphviz
 pkg install -y softflowd
 pkg install -y sqlite3
 pkg install -y sudo
