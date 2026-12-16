@@ -191,8 +191,8 @@ DL_UB_NAME="ub_current.tgz"
 esac
 
 #check is FreeBSD installation clean
-PKG_COUNT=`/usr/sbin/pkg info | /usr/bin/wc -l`
-if [ $PKG_COUNT -ge 2 ]
+PKG_COUNT=`/usr/sbin/pkg info | /usr/bin/grep -v FreeBSD | /usr/bin/wc -l`
+if [ $PKG_COUNT -ge 3 ]
 then
 echo "UBinstaller supports setup only for clean FreeBSD distribution. Installation is aborted."
 exit
