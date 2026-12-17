@@ -44,6 +44,7 @@ $DIALOG --menu "Choose FreeBSD version and architecture" 16 50 8 \
     152_6M "FreeBSD 15.2 amd64" \
     151_6M "FreeBSD 15.1 amd64" \
     145_6M "FreeBSD 14.5 amd64" \
+    152_6X "FreeBSD 15.2 amd64 (testing)" \
     2> /tmp/ubarch
 clear
 
