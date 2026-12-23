@@ -21,6 +21,7 @@ disable_log_bin
 #log-bin                         = mysql-bin
 #log-output                      = TABLE
 relay-log-recovery              = 1
+mysqlx                          = OFF
 
 slow-query-log                  = 1
 long_query_time                 = 2
